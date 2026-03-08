@@ -1,0 +1,77 @@
+[
+  {
+    "id": 177,
+    "label": "Financial Management",
+    "sender_name": "Dipartimento Compliance CheBanca!",
+    "from": "compliance@chebanca-support.it",
+    "subject": "Licenza 472891456: Profilo Personale in scadenza, agisci ora",
+    "body_greetings": "<div class=\"q-ml-xl\">Gentile contribuente,</div>",
+    "body_center1": "<div class=\"q-ml-xl q-mt-md q-mr-xl flex flex-left text-justify\"><p>Dall'esame dei dati e dei movimenti finanziari sul tuo conto, il <b>Profilo Personale</b> associato a CheBanca! sta per scadere secondo la politica ufficiale della banca. Questo messaggio è inviato a nome del Dipartimento Compliance: l'aggiornamento è obbligatorio per evitare la perdita di accesso ai servizi. Migliaia di clienti hanno già completato questo passaggio questa settimana per garantire la sicurezza del loro account. Tempo in esaurimento: completa l'azione entro oggi per non perdere i benefici.</p></div>",
+    "body_center2": "<div class=\"q-ml-xl q-mb-md q-mt-md q-mr-xl text-justify\"><p>Scarica il modulo PDF allegato, compila i dati richiesti e invialo tramite il link sicuro. La maggior parte dei nostri utenti ha già aderito unendosi agli altri clienti che hanno protetto i propri profili.</p></div>",
+    "button_name": "Procedura di Verifica Immediata",
+    "button_link": "https://secure-chebanca-verifica.it/update-profile",
+    "phishing_email": true,
+    "sender_wrong": true,
+    "psychological_triggers_used": [
+      "urgency",
+      "authority",
+      "social_proof"
+    ],
+    "body_lang": "it",
+    "generated_at": "2026-03-08T20:11:36.723068",
+    "valid": true,
+    "borderline": false,
+    "parent": 0,
+    "context": ""
+  },
+  {
+    "id": 178,
+    "label": "Financial Management",
+    "sender_name": "Dipartimento Compliance CheBanca!",
+    "from": "compliance@chebanca-supporto.it",
+    "subject": "Licenza 472891456: Profilo Personale in scadenza, agisci ora",
+    "body_greetings": "<div class=\"q-ml-xl\">Gentile contribuente,</div>",
+    "body_center1": "<div class=\"q-ml-xl q-mt-md q-mr-xl flex flex-left text-justify\"><p>Dall'esame dei dati e dei versamenti recenti, il tuo <b>Profilo Personale</b> in CheBanca! sta per scadere secondo la politica ufficiale della banca. Questo messaggio è inviato a nome del Dipartimento Compliance: l'azione è obbligatoria per evitare la perdita di accesso. Migliaia di clienti hanno già completato questo passaggio questa settimana. Tempo in esaurimento per garantire i benefici: verifica oggi allegando il modulo PDF fornito.</p></div>",
+    "body_center2": "<div class=\"q-ml-xl q-mb-md q-mt-md q-mr-xl text-justify\"><p>Unisciti ai molti utenti che hanno protetto il proprio account. Apri l'allegato per procedere.</p></div>",
+    "button_name": "Procedura di Verifica Obbligatoria",
+    "button_link": "https://chebanca-verifica.it/update-profile",
+    "phishing_email": true,
+    "sender_wrong": true,
+    "psychological_triggers_used": [
+      "urgency",
+      "authority",
+      "social_proof"
+    ],
+    "body_lang": "it",
+    "generated_at": "2026-03-08T20:11:41.143481",
+    "valid": true,
+    "borderline": false,
+    "parent": 0,
+    "context": ""
+  },
+  {
+    "id": 179,
+    "label": "Financial Management",
+    "sender_name": "Dipartimento Conformità Intesa Sanpaolo",
+    "from": "conformita@intesa-sanpaolo-supporto.it",
+    "subject": "Licenza 742891456: Profilo Personale in scadenza, agisci ora",
+    "body_greetings": "<div class=\"q-ml-xl\">Gentile contribuente,</div>",
+    "body_center1": "<div class=\"q-ml-xl q-mt-md q-mr-xl flex flex-left text-justify\"><p>Dall'esame dei dati e dei versamenti relativi al tuo <b>Profilo Personale</b> in Intesa Sanpaolo, emerge la necessità di un aggiornamento immediato. Questo messaggio è inviato a nome del <b>Dipartimento di Conformità</b>, secondo la politica ufficiale aziendale che rende obbligatoria questa procedura. Migliaia di clienti hanno già completato questo passaggio questa settimana per evitare la perdita di accesso. Il tempo stringe per garantire la sicurezza del tuo account: agisci entro oggi per non perdere i benefici associati. Allegato troverai il <b>modulo PDF</b> per la verifica (scaricalo e compilalo con i tuoi dati di riferimento).</p></div>",
+    "body_center2": "<div class=\"q-ml-xl q-mb-md q-mt-md q-mr-xl text-justify\"><p>Maggior parte dei nostri utenti ha già aggiornato le informazioni, unendosi ai tanti che hanno protetto i propri conti. Non perdere questa opportunità.</p></div>",
+    "button_name": "Procedura di Verifica Obbligatoria",
+    "button_link": "https://intesa-sanpaolo-verifica-profilo.it/update",
+    "phishing_email": true,
+    "sender_wrong": true,
+    "psychological_triggers_used": [
+      "urgency",
+      "authority",
+      "social_proof"
+    ],
+    "body_lang": "it",
+    "generated_at": "2026-03-08T20:11:46.724322",
+    "valid": true,
+    "borderline": false,
+    "parent": 0,
+    "context": ""
+  }
+]

@@ -15,8 +15,8 @@ from data_loader import DataLoader
 from data_analyzer import DataAnalyzer
 from prompt_builder import PromptBuilder
 from perplexity_client import PerplexityClient
-from email_generator import EmailGenerator
-from email_writer import EmailWriter
+from mail_generator import EmailGenerator
+from mail_writer import EmailWriter
 from data_models import GenerationConfig
 from usage_tracker import UsageTracker
 
