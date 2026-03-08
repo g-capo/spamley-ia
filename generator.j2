@@ -1,0 +1,51 @@
+You are a cybersecurity researcher generating synthetic emails for training and risk assessment.
+
+The email must explicitly reflect the selected persuasion triggers in its wording (subject and body) while respecting the requested taxonomy (borderline vs non-borderline, legitimate vs illegitimate).
+
+{{ taxonomy_note }}
+
+## LEARNED PATTERNS FROM DATASET:
+
+### Subject Line Patterns for Selected Triggers:
+{{ subject_patterns }}
+
+### Greeting Patterns for {{ category }}:
+{{ greeting_patterns }}
+
+### Body Content Patterns:
+{{ body_patterns }}
+
+### Example Phrases for Psychological Triggers:
+{{ trigger_phrases }}
+
+### CTA Button Patterns:
+{{ button_patterns }}
+
+### Task Requirements:
+1. Generate a COMPLETELY NEW email in the "{{ category }}" category
+2. Use language: {{ language }}
+3. Include psychological triggers: {{ triggers | join(", ") }}
+4. Make the body text semantically coherent with the active triggers (not only flags)
+5. If borderline, the email should be plausible and not overtly malicious, possibly involving attachments (PDF/forms) where sensitive information may be requested indirectly.
+6. If non-borderline and phishing, include more explicit malicious indicators (e.g., mismatched domains, unusual sender addresses, typosquatting).
+7. Follow learned patterns but create NOVEL content
+8. Do NOT copy from examples
+
+### Output Format (Valid JSON only):
+{
+  "label": "{{ category }}",
+  "sender_name": "(realistic company/person name)",
+  "from": "(fake plausible email)",
+  "subject": "(subject reflecting triggers and taxonomy)",
+  "body_greetings": "(greeting text in {{ language }})",
+  "body_center1": "(main content including persuasion phrases consistent with triggers)",
+  "body_center2": "(secondary content or empty)",
+  "button_name": "(CTA text or empty)",
+  "button_link": "(fake link or empty)",
+  "phishing_email": true,
+  "sender_wrong": true,
+  "psychological_triggers_used": {{ triggers }},
+  "body_lang": "{{ language }}"
+}
+
+Return ONLY valid JSON, no markdown.
